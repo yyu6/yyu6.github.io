@@ -5,6 +5,17 @@ permalink: /publications/
 author_profile: true
 ---
 
+<p align="center"><strong>----2027----</strong></p>
+
+**Learning to Communicate: Toward End-to-End Optimization of Multi-Agent Language Systems** <br>
+Ye Yu, Heming Liu, Haibo Jin, Xiaopeng Yuan, Peng Kuang, <ins>*Yaoning Yu*</ins>, Haohan Wang <br>
+*International Conference on Learning Representations (ICLR) 2027* [[PDF](https://arxiv.org/pdf/2604.21794)]
+
+**ThreadBench: Benchmarking Realism in Agentic Simulation of Real-world Discussions** <br>
+<ins>*Yaoning Yu*</ins>, Ye Yu, John Sciarappo, Haojing Luo, Kai-min Chang, Yi-Chia Wang, Haohan Wang <br>
+*International Conference on Learning Representations (ICLR) 2027* [[PDF](https://arxiv.org/abs/2606.14715) | [code](https://yyu6.github.io/ThreadBench/)]
+
+
 <p align="center"><strong>----2026----</strong></p>
 
 **The Last Mile to the Real World: Agent-Native Primitives as Reusable Building Blocks for Solving Real-World Tasks** <br>
@@ -14,14 +25,6 @@ Haibo Jin, Peng Kuang, Xiaopeng Yuan, Lucheng Fu, Jerry Wang, Xucheng Yu, <ins>*
 **CARD: Controlled Agentic Reddit Discussions for Credit Card Simulation** <br>
 <ins>*Yaoning Yu*</ins>, Kai-Min Chang, Ye Yu, Yi-Chia Wang, Haojing Luo, Haohan Wang <br>
 [[preprint](https://arxiv.org/abs/2608.09790)]
-
-**Learning to Communicate: Toward End-to-End Optimization of Multi-Agent Language Systems** <br>
-Ye Yu, Heming Liu, Haibo Jin, Xiaopeng Yuan, Peng Kuang, <ins>*Yaoning Yu*</ins>, Haohan Wang <br>
-*International Conference on Learning Representations (ICLR) 2027* [[PDF](https://arxiv.org/pdf/2604.21794)]
-
-**ThreadBench: Benchmarking Realism in Agentic Simulation of Real-world Discussions** <br>
-<ins>*Yaoning Yu*</ins>, Ye Yu, John Sciarappo, Haojing Luo, Kai-min Chang, Yi-Chia Wang, Haohan Wang <br>
-*International Conference on Learning Representations (ICLR) 2027* [[PDF](https://arxiv.org/abs/2606.14715) | [code](https://yyu6.github.io/ThreadBench/)]
 
 **Do Self-Evolving Agents Forget? Capability Degradation and Preservation in Lifelong LLM Agent Adaptation** <br>
 Ye Yu, Xiaopeng Yuan, Haibo Jin, Heming Liu, <ins>*Yaoning Yu*</ins>, Haohan Wang <br>
